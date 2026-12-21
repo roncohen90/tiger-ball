@@ -6,7 +6,7 @@ You play through levels with a limited number of lives and bombs, clearing targe
 
 ## Screenshots
 
-![Gameplay](screenshots/gameplay-1.jpg)
+![Gameplay](screenshots/gameplay-hq.jpg)
 ![Gameplay level 2](screenshots/gameplay-2.jpg)
 ![Champion screen](screenshots/champion.jpg)
 
