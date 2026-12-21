@@ -1,0 +1,17 @@
+buildscript {
+    repositories {
+        maven { url 'https://maven.google.com' }
+        maven { url 'https://repo1.maven.org/maven2' }
+    }
+    dependencies {
+        // שדרוג חובה לגרסה 8.1.0 (או חדשה יותר) כדי לתמוך ב-Gradle 8.5 ולפתור את שגיאת ה-Task
+        classpath 'com.android.tools.build:gradle:9.0.1'
+    }
+}
+
+allprojects {
+    repositories {
+        maven { url 'https://maven.google.com' }
+        maven { url 'https://repo1.maven.org/maven2' }
+    }
+}
